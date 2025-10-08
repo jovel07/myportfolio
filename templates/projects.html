@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>My Projects</h1>
+
+    <section class="projects-grid">
+        <article class="project-card">
+            <h3>New Project — Add title here</h3>
+            <p>Short description of the project. Replace this text with the project's summary.</p>
+            <ul>
+                <li>Key feature or technology used.</li>
+                <li>Another important detail about the project.</li>
+            </ul>
+            <div class="card-actions">
+                <a class="btn btn-outline" href="#">Details</a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <h3>IoT-Based Automation Project</h3>
+            <p>Designed and implemented an IoT-based automation system to control lights and fans using sensors.</p>
+            <ul>
+                <li>Integrated NodeMCU/Arduino Uno with motion and temperature sensors.</li>
+                <li>Improved energy efficiency by ensuring appliances operated only when required.</li>
+            </ul>
+            <div class="card-actions">
+                <a class="btn btn-outline" href="#">Details</a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <h3>Security Policy Management (Tkinter)</h3>
+            <p>Developed a desktop UI for creating and managing organizational security policies with encryption and verification.</p>
+            <ul>
+                <li>SHA-256 password encryption and two-step email verification.</li>
+                <li>Integrated SQLite for secure data storage.</li>
+            </ul>
+            <div class="card-actions">
+                <a class="btn btn-outline" href="#">Details</a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <h3>Responsive Website Development</h3>
+            <p>Built responsive and interactive web pages using HTML, CSS, and JavaScript during an internship.</p>
+            <div class="card-actions">
+                <a class="btn btn-outline" href="#">View</a>
+            </div>
+        </article>
+
+    </section>
+{% endblock %}
